@@ -4,6 +4,8 @@
 
 M.Sc. in Automatisierung, computerintegrierten Technologien und Robotik, KPI Kyjiw (Igor Sikorsky Kyiv Polytechnic Institute). Ich entwickle Computer-Vision- und Perception-Pipelines (`PyTorch`, `YOLO`, `OpenCV`, `ONNX`) auf Basis von physikalischer Sensorik, Zustandsschätzung und Regelungstechnik (`Kalman-Filterung`, `BINS/GNSS`, optische Systeme/CCD, `CAD/FEM`).
 
+
+Praxiserfahrung in der Industrie: QA Test Engineer bei Ajax Systems (IoT-Sicherheitsgeräte) sowie Erfahrung in der Fertigung von Elektrofahrzeugen, UAVs und Elektronik.
 ---
 
 ## Ausgewähltes Projekt
